@@ -1,0 +1,24 @@
+{% extends 'main/layout.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<div class="feature">
+        <h1>{{ title }}</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reiciendis ex amet necessitatibus odit voluptates. Repudiandae amet commodi at officiis non.</p>
+        <button> <class="btn btn-warning>На странцу про нас </button>
+
+        {% for el in values%}
+                {% if el == 'Hello' %}
+                {% filter upper %}
+                <p>{{ el }}</p>
+        {% endfilter %}
+        {% endif %}
+        {% endfor %}
+
+        {% for el in obj %}
+                <p>{{ el }}</p>
+        {% endfor %}
+
+</div>
+{% endblock %}
